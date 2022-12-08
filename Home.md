@@ -5,7 +5,7 @@ Author: Manuel Garcia, Mercedes Newton, Willenton Bridges, Alice Ma
 ## Introduction
 
 A light display tower that utilized audio input to create a unique and exciting light show. The tower will change light color and intensity according to the music in order to always create the perfect vibe. This is the perfect product for all ages, specifically anyone who enjoys music and excellent vibes. This is a practical and fun product that we could all see having in our homes.
-![](https://github.com/manga222/411-group-6-2022/pull/1/commits/f949355a63a3a79ba0d94ecfd1021d42a703d284#diff-dd7c7f80ba79d2613e2a120b756667c8c7e563cfbe1cd0ad758cdaa9aff5726e)
+![](https://github.com/manga222/411-group-6-2022/blob/Pictures/IMG_5339.jpg)
 
 ### Rationale
 
