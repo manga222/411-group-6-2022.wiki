@@ -8,9 +8,15 @@ A light display tower that utilized audio input to create a unique and exciting 
 
 ![](https://github.com/manga222/411-group-6-2022/blob/Pictures/IMG_5339.jpg)
 
-### Rationale
+### Motivation
 
-What are you trying to accomplish? What’s wrong with things the way they are now?
+Searching for a light centerpiece, we identified needs that we had not seen satiated in the current market
+Our prototype provides a solution that is…..
+* Affordable 
+* Portable
+* Compatible with any audio
+* Unique 
+* aesthetically pleasing
 
 ### Background
 
