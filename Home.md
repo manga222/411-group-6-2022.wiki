@@ -36,9 +36,13 @@ Our prototype provides a solution that is…..
 * May have light intensity settings
 * May have amplifying speakers
 
-### Terminology
+### Physical Design
 
-If the document uses any special words or terms, list them here.
+* Helix shape for optimal height, light, and appearance
+* Lights attached on interior of steel bars to prevent harshness
+* 6 bars to both allow for a multitude of light strips yet stay lightweight and mobile
+* Circuitry placed in base and out of sight
+* Disco ball centered and hung at the top of tower
 
 ### Non-Goals
 
