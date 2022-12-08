@@ -18,9 +18,23 @@ Our prototype provides a solution that is…..
 * Unique 
 * aesthetically pleasing
 
-### Background
+### Requirements
 
-Describe any historical context that would be needed to understand the document, including legacy considerations.
+* Must change LED color according to surrounding sound and/or music
+* Must be aesthetically pleasing
+* Must be safe
+* Must be user friendly (single power button)
+* Must be portable
+* Should change LED intensity / frequency according to surrounding sound and/or music
+* Should be less than 30lbs
+* Should be 2 feet tall
+* Should have a metal base
+* Should have a disco ball and RGB spotlight
+* Should have soft bottom to prevent scratching floor
+* May input music internally through microcontroller and use FFT to filter frequency
+* May be battery powered
+* May have light intensity settings
+* May have amplifying speakers
 
 ### Terminology
 
