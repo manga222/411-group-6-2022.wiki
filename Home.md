@@ -18,7 +18,7 @@ Our prototype provides a solution that is…..
 * Unique 
 * aesthetically pleasing
 
-### Requirements
+## Proposed Design Requirements
 
 * Must change LED color according to surrounding sound and/or music
 * Must be aesthetically pleasing
@@ -44,17 +44,10 @@ Our prototype provides a solution that is…..
 * Circuitry placed in base and out of sight
 * Disco ball centered and hung at the top of tower
 
-### Non-Goals
-
-If there are related problems that you have decided not to address with this design, but which someone might conceivably expect you to solve, then list them here.
-
-## Proposed Design
-
-Start with a brief, high-level description of the solution. The following sections will go into more detail.
-
 ### System Architecture
 
-If the design consists of a collaboration between multiple large-scale components, list those components here — or better, include a diagram.
+* ESP-32
+
 
 ### Data Model
 
